@@ -40,7 +40,7 @@ jobs:
 
       - name: Upload coverage
         if: steps.project.outputs.exists == 'true'
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v7
         with:
           files: ./coverage/coverage-final.json
           token: ${{ secrets.CODECOV_TOKEN }}
