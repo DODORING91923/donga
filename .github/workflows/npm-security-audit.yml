@@ -22,10 +22,6 @@ jobs:
   security-audit:
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: week09
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -36,10 +32,12 @@ jobs:
           node-version: 24
 
       - name: Generate lockfile
+        working-directory: week09
         run: npm install --package-lock-only
 
       - name: Run npm audit
         id: audit
+        working-directory: week09
         run: |
           npm audit --json > audit-report.json || echo "audit_failed=true" >> "$GITHUB_OUTPUT"
 
@@ -71,9 +69,17 @@ jobs:
               return;
             }
 
+            const body = `npm audit에서 취약점이 발견되었습니다.
+
+            검사 결과:
+
+            \`\`\`json
+            ${report.slice(0, 60000)}
+            \`\`\``;
+
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
               title,
-              body: 'npm audit에서 취약점이 발견되었습니다.\n\n아래 검사 결과를 확인하고 조치해 주세요.\n\n```json\n' + report.slice(0, 60000) + '\n```'
+              body
             });
