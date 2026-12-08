@@ -1,0 +1,16 @@
+{
+  "name": "@dodoring91923/week09-package",
+  "version": "1.0.1",
+  "description": "Week 09 npm package deployment practice",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
