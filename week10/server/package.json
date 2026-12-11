@@ -1,0 +1,10 @@
+{
+  "name": "week10-deployment-server",
+  "version": "1.0.0",
+  "description": "Week 10 cloud deployment practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC"
+}
