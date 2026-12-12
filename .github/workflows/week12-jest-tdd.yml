@@ -1,0 +1,35 @@
+name: Week 12 Jest TDD Coverage
+
+on:
+  push:
+    branches:
+      - main
+      - feature/week12-jest-tdd-coverage
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: week12
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: week12/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Jest coverage
+        run: npm run test:coverage
