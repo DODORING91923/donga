@@ -152,13 +152,6 @@ OSS기반SW프로그래밍 수업의 실습과 학습 내용을 기록합니다.
 - 기간: 2026년 9월 ~ 12월
 - 과목: OSS기반SW프로그래밍
 
-## 🔗 관련 문서
-
-- [Repository 관리 규칙](https://github.com/DODORING91923/donga/blob/main/RULES.md)
-- [학기 목표](https://github.com/DODORING91923/donga/blob/main/GOALS.md)
-- [OSS기반SW프로그래밍 수업 자료](https://github.com/DODORING91923/donga/blob/main/classes/OSS%EA%B8%B0%EB%B0%98SW%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D)
-- [바리: 버려진 아이](https://github.com/DODORING91923/donga/tree/main/project/bari)
-- [GROUP RIDE](https://github.com/DODORING91923/donga/tree/main/project/group-ride)
 
 ## 📌 현재 상태
 
