@@ -1,0 +1,43 @@
+{
+  "experiment": "GROUP RIDE Formation Status A/B Test",
+  "data_type": "scenario-based simulation",
+  "duration": "2 weeks",
+  "metrics": [
+    {
+      "week": 1,
+      "variant": "A",
+      "participants": 10,
+      "feature_usage_rate": 80,
+      "task_completion_rate": 80,
+      "satisfaction_score": 3.8,
+      "usability_score": 3.9
+    },
+    {
+      "week": 1,
+      "variant": "B",
+      "participants": 10,
+      "feature_usage_rate": 90,
+      "task_completion_rate": 90,
+      "satisfaction_score": 4.3,
+      "usability_score": 4.0
+    },
+    {
+      "week": 2,
+      "variant": "A",
+      "participants": 10,
+      "feature_usage_rate": 80,
+      "task_completion_rate": 80,
+      "satisfaction_score": 3.8,
+      "usability_score": 3.9
+    },
+    {
+      "week": 2,
+      "variant": "B",
+      "participants": 10,
+      "feature_usage_rate": 90,
+      "task_completion_rate": 90,
+      "satisfaction_score": 4.4,
+      "usability_score": 4.1
+    }
+  ]
+}
