@@ -1,78 +1,58 @@
-# Week 13 - GROUP RIDE 실험 및 검증
+# Week 13 - Experiment Validation
 
-## 1. 실험 개요
+## 1. 과제 목표
 
-GROUP RIDE의 그룹 위치 공유 기능을 대상으로 A/B 테스트를 설계하고 사용자 시나리오를 평가한다.
+GROUP RIDE 프로젝트를 대상으로 Feature Flag 기반 A/B 테스트를 설계하고, 사용자 설문을 통해 두 버전의 사용성을 비교했다.
 
-- A안: 기본 위치 공유
-- B안: 기본 위치 공유 + 대열 상태 표시
+## 2. 실험 구성
 
-## 2. 사용자 평가
+| 구분 | A안 | B안 |
+|---|---|---|
+| 기능 | 기본 위치 공유 | 위치 공유 + 대열 상태 표시 |
+| Feature Flag | A | B |
 
-서로 다른 10개 LLM 페르소나를 구성하여 사용 시나리오를 평가했다.
+- 참여자: 10명
+- 설문 응답: 총 20건
+- 평가 기간: 1주차 및 2주차 설문
+- 평가 항목: 위치 확인, 사용 편의성, 만족도
 
-평가 항목:
-- 사용 편의성
-- 기능 유용성
-- 화면 이해도
-- 개선 요구사항
+## 3. 구현 내용
 
-평가 결과:
-- 사용 편의성: 3.70 / 5
-- 기능 유용성: 4.60 / 5
-- 화면 이해도: 3.90 / 5
+- `src/feature-flag.cjs`: Feature Flag 구현
+- `src/test-feature-flag.cjs`: A/B 버전 전환 테스트
+- `src/evaluate-feedback.cjs`: 페르소나 피드백 평가
+- `src/analyze-experiment.cjs`: 설문 결과 분석
 
-## 3. Feature Flag 및 A/B 테스트
+## 4. 데이터 및 실험 문서
 
-환경변수 `GROUP_RIDE_EXPERIMENT`를 사용하여 A안과 B안을 전환한다.
+- `data/personas.md`: 10개 LLM 사용자 페르소나
+- `data/persona-feedback.json`: 페르소나별 평가 결과
+- `data/ab-test-results.json`: 사용자 설문 응답 및 평가 데이터
+- `docs/experiment-plan.md`: 실험 계획
+- `docs/decision-record.md`: 실험 결과 및 의사결정 기록
 
-A안 실행 명령어:
+## 5. A/B 테스트 결과
 
-    $env:GROUP_RIDE_EXPERIMENT="A"
-    node week13\src\test-feature-flag.cjs
-
-B안 실행 명령어:
-
-    $env:GROUP_RIDE_EXPERIMENT="B"
-    node week13\src\test-feature-flag.cjs
-
-## 4. 결과 분석
-
-| 지표 | A안 | B안 |
+| 평가 지표 | A안 평균 | B안 평균 |
 |---|---:|---:|
-| 기능 사용률 | 80% | 90% |
-| 작업 완료율 | 80% | 90% |
-| 만족도 | 3.80 | 4.35 |
-| 사용 편의성 | 3.90 | 4.05 |
+| 위치 확인 | 4.80 | 4.40 |
+| 사용 편의성 | 4.40 | 4.30 |
+| 만족도 | 4.60 | 4.50 |
 
-## 5. 의사결정
+A안이 세 평가 항목에서 모두 높은 평균을 기록했다.
 
-**Persevere - B안 유지**
+B안은 2주차에 사용 편의성과 만족도가 각각 0.20점 상승했지만, 전체 평균에서는 A안을 넘지 못했다.
 
-시나리오 기반 비교 결과에서 B안이 모든 지표에서 높은 값을 기록했다.
+## 6. 최종 의사결정
 
-후속 개선 사항:
-- 첫 사용자 안내
-- 그룹원 간 거리 표시
-- 대열 상태별 시각적 구분
-- 위치 갱신 상태 표시
+**Pivot - B안 개선 후 재평가**
 
-## 6. 주요 파일
+대열 상태 표시 기능의 가독성, 야간 모드, 다수 인원 표시 문제를 개선한 후 다시 평가하기로 결정했다.
 
-| 파일 | 설명 |
-|---|---|
-| `docs/experiment-plan.md` | 실험 계획 및 시나리오 |
-| `docs/decision-record.md` | 최종 의사결정 기록 |
-| `data/personas.md` | 사용자 페르소나 10명 |
-| `data/persona-feedback.json` | 페르소나 평가 데이터 |
-| `data/ab-test-results.json` | A/B 비교 데이터 |
-| `src/feature-flag.cjs` | Feature Flag 구현 |
-| `src/test-feature-flag.cjs` | A/B 전환 테스트 |
-| `src/evaluate-feedback.cjs` | 사용자 평가 집계 |
-| `src/analyze-experiment.cjs` | A/B 지표 분석 |
+## 7. 데이터 한계
 
-## 7. 데이터 범위
-
-사용자 평가는 LLM 페르소나 기반이며, A/B 비교 데이터는 시나리오 기반 시뮬레이션이다.
-
-실제 사용자 10명의 응답이나 실제 서비스에서 2주간 운영한 실측 결과는 아니다.
+- 각 그룹 참여자는 5명이다.
+- 동일한 참여자가 1주차와 2주차에 반복 응답했다.
+- 설문 응답은 사용자가 제공한 자료를 바탕으로 정리했다.
+- 실제 앱 사용 중 수집된 응답인지 테스트 시나리오에서 수집된 응답인지는 확인되지 않았다.
+- 설문 결과만으로 실제 도로 안전성이나 통계적 유의성을 입증할 수 없다.
