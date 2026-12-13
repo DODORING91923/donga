@@ -1,0 +1,69 @@
+{
+  "experiment": "GROUP RIDE A/B Test",
+  "data_type": "user-provided survey responses",
+  "collection_period": "two weekly survey rounds",
+  "participants": 10,
+  "total_responses": 20,
+  "variants": {
+    "A": "기본 위치 공유",
+    "B": "위치 공유 + 대열 상태 표시"
+  },
+  "metrics": [
+    {
+      "week": 1,
+      "variant": "A",
+      "respondent_count": 5,
+      "location_visibility": [4, 5, 4, 5, 5],
+      "ease_of_use": [4, 5, 4, 4, 5],
+      "satisfaction": [4, 5, 5, 4, 5],
+      "comments": [
+        "그룹 인원이 많아지면 프로필이 화면을 채울 수 있음",
+        "UI가 보기 조금 불편함",
+        "사람들이 멀리 떨어져 있으면 확인하기 어려움"
+      ]
+    },
+    {
+      "week": 1,
+      "variant": "B",
+      "respondent_count": 5,
+      "location_visibility": [5, 4, 5, 4, 4],
+      "ease_of_use": [4, 4, 5, 4, 4],
+      "satisfaction": [5, 4, 5, 4, 4],
+      "comments": [
+        "너무 멀리 떨어져 있으면 확인하기 어려움",
+        "야간 모드가 필요함"
+      ]
+    },
+    {
+      "week": 2,
+      "variant": "A",
+      "respondent_count": 5,
+      "location_visibility": [5, 5, 5, 5, 5],
+      "ease_of_use": [5, 4, 4, 5, 4],
+      "satisfaction": [5, 4, 5, 5, 4],
+      "comments": [
+        "야간에는 확인하기 어려움",
+        "익숙해졌지만 UI 개선은 여전히 필요함"
+      ]
+    },
+    {
+      "week": 2,
+      "variant": "B",
+      "respondent_count": 5,
+      "location_visibility": [5, 4, 4, 4, 5],
+      "ease_of_use": [5, 4, 4, 4, 5],
+      "satisfaction": [5, 4, 5, 4, 5],
+      "comments": [
+        "대열 표시가 조금 더 컸으면 좋겠음",
+        "실제 도로에서 사용하기에는 여전히 안전하지 않아 보임"
+      ]
+    }
+  ],
+  "data_limitations": [
+    "설문 응답은 사용자가 제공한 자료를 바탕으로 정리함",
+    "실제 앱 사용 중 수집된 응답인지 테스트 시나리오를 경험한 뒤 수집된 응답인지는 확인되지 않음",
+    "각 그룹의 응답자는 5명으로 표본이 작음",
+    "동일한 응답자가 1주 차와 2주 차에 반복 응답함",
+    "자기보고식 설문이므로 실제 사용 성능이나 안전성을 입증하지 않음"
+  ]
+}

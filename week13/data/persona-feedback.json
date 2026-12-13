@@ -1,0 +1,107 @@
+{
+  "evaluation_type": "LLM persona-based evaluation",
+  "product": "GROUP RIDE",
+  "personas_evaluated": 10,
+  "evaluations": [
+    {
+      "persona_id": 1,
+      "name": "초보 그룹 라이더",
+      "scenario": "그룹에 참여한 후 지도에서 다른 구성원의 위치를 확인한다.",
+      "usability": 4,
+      "usefulness": 5,
+      "clarity": 3,
+      "feedback": "기본 위치 공유는 유용하지만 처음 사용하는 사람에게는 안내가 더 필요하다.",
+      "improvement": "첫 사용 안내와 간단한 사용법 추가"
+    },
+    {
+      "persona_id": 2,
+      "name": "장거리 라이더",
+      "scenario": "장거리 이동 중 그룹원의 위치를 지속적으로 확인한다.",
+      "usability": 4,
+      "usefulness": 5,
+      "clarity": 4,
+      "feedback": "실시간 위치 공유가 핵심 기능으로 유용하다.",
+      "improvement": "위치 갱신 상태 표시"
+    },
+    {
+      "persona_id": 3,
+      "name": "그룹 리더",
+      "scenario": "그룹 전체의 진행 상태와 대열을 확인한다.",
+      "usability": 4,
+      "usefulness": 5,
+      "clarity": 4,
+      "feedback": "대열 상태를 한눈에 볼 수 있다면 그룹 관리가 편리할 것 같다.",
+      "improvement": "전체 대열 요약 표시"
+    },
+    {
+      "persona_id": 4,
+      "name": "후미 담당 사용자",
+      "scenario": "이동 중 뒤처지는 그룹원이 있는지 확인한다.",
+      "usability": 3,
+      "usefulness": 5,
+      "clarity": 3,
+      "feedback": "그룹 간격을 확인할 수 있는 기능이 필요하다.",
+      "improvement": "그룹원 간 거리와 상태 표시"
+    },
+    {
+      "persona_id": 5,
+      "name": "자동차 이용자",
+      "scenario": "자동차로 이동하면서 그룹원의 위치를 확인한다.",
+      "usability": 4,
+      "usefulness": 4,
+      "clarity": 4,
+      "feedback": "위치 확인은 편리하지만 지도 정보가 더 명확했으면 좋겠다.",
+      "improvement": "지도와 위치 표시 가독성 개선"
+    },
+    {
+      "persona_id": 6,
+      "name": "도보 이용자",
+      "scenario": "도보로 이동하면서 그룹의 합류 위치를 확인한다.",
+      "usability": 3,
+      "usefulness": 4,
+      "clarity": 3,
+      "feedback": "화면에 정보가 많으면 사용하기 어려울 수 있다.",
+      "improvement": "간결한 화면 구성"
+    },
+    {
+      "persona_id": 7,
+      "name": "대중교통 이용자",
+      "scenario": "대중교통으로 이동한 뒤 그룹의 모임 장소를 찾는다.",
+      "usability": 4,
+      "usefulness": 4,
+      "clarity": 5,
+      "feedback": "그룹 합류 위치를 쉽게 확인할 수 있으면 유용하다.",
+      "improvement": "합류 지점 강조 표시"
+    },
+    {
+      "persona_id": 8,
+      "name": "데이터 절약형 사용자",
+      "scenario": "데이터와 배터리 사용을 고려하면서 위치 공유를 이용한다.",
+      "usability": 3,
+      "usefulness": 4,
+      "clarity": 4,
+      "feedback": "위치 공유 기능이 배터리를 많이 사용할까 걱정된다.",
+      "improvement": "위치 업데이트 주기 설정"
+    },
+    {
+      "persona_id": 9,
+      "name": "안전 중시 사용자",
+      "scenario": "그룹 이동 중 구성원이 대열에서 벗어났는지 확인한다.",
+      "usability": 4,
+      "usefulness": 5,
+      "clarity": 4,
+      "feedback": "그룹 이탈 상태를 빠르게 확인할 수 있으면 좋겠다.",
+      "improvement": "이탈 상태 알림"
+    },
+    {
+      "persona_id": 10,
+      "name": "기능 분석형 사용자",
+      "scenario": "기본 위치 공유와 대열 상태 표시 기능을 비교한다.",
+      "usability": 4,
+      "usefulness": 5,
+      "clarity": 5,
+      "feedback": "대열 상태 표시가 추가되면 기능의 활용도가 높아질 것 같다.",
+      "improvement": "대열 상태별 시각적 구분"
+    }
+  ]
+}
