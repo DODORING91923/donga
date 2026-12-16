@@ -1,0 +1,9 @@
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:13.851Z"}
+{"userId":"user-003","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:28.130Z"}
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:53.686Z"}
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:53.693Z"}
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:53.697Z"}
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:53.701Z"}
+{"userId":"user-001","eventName":"experiment_exposure","variant":"B","timestamp":"2026-12-12T14:44:53.707Z"}
+{"userId":"user-001","eventName":"button_click","variant":"B","timestamp":"2026-12-12T14:45:13.751Z"}
+{"userId":"user-001","eventName":"conversion","variant":"B","timestamp":"2026-12-12T14:45:25.937Z"}

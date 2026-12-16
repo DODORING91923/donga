@@ -1,1 +1,7 @@
 week09/.npmrc
+
+# Week 11 environment variables
+week11/.env
+
+# Node.js dependencies
+node_modules/
